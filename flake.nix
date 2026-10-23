@@ -6,8 +6,8 @@
   outputs = { self, nixpkgs }:
     let
       # version and sha256 are maintained by .github/workflows/update.yml.
-      version = "4.13.35";
-      sha256 = "d4fc9ff8dbc8e3ac39d51489d8a9d66067869a6821d53dfbd738a29fd2d77a10";
+      version = "4.13.78";
+      sha256 = "9ce6f2923e01d5e004e95c07651c8aae68f9abe86864b8e4224b0331e49bc6ef";
 
       systems = [ "x86_64-linux" ];
       forAll = nixpkgs.lib.genAttrs systems;
