@@ -2,12 +2,12 @@ include $(TOPDIR)/rules.mk
 include $(INCLUDE_DIR)/kernel.mk
 
 PKG_NAME:=iavf-intel
-PKG_VERSION:=4.13.78
+PKG_VERSION:=4.13.82
 PKG_RELEASE:=1
 
 PKG_SOURCE:=iavf-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://github.com/intel/ethernet-linux-iavf/releases/download/v$(PKG_VERSION)
-PKG_HASH:=9ce6f2923e01d5e004e95c07651c8aae68f9abe86864b8e4224b0331e49bc6ef
+PKG_HASH:=e93f8a15f311b25575005b81a54324b2df2b7b005c06960f23948a73325684c7
 PKG_BUILD_DIR:=$(KERNEL_BUILD_DIR)/iavf-$(PKG_VERSION)
 
 PKG_LICENSE:=GPL-2.0

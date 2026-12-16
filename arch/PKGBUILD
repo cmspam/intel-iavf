@@ -4,7 +4,7 @@
 # local builds.
 pkgname=iavf-dkms
 _pkgname=iavf
-pkgver=4.13.78
+pkgver=4.13.82
 pkgrel=1
 pkgdesc="Intel Ethernet Adaptive Virtual Function (iavf) out-of-tree driver, DKMS"
 arch=('any')
@@ -13,7 +13,7 @@ license=('GPL-2.0-only')
 depends=('dkms')
 provides=("iavf=${pkgver}")
 source=("${_pkgname}-${pkgver}.tar.gz::https://github.com/intel/ethernet-linux-iavf/releases/download/v${pkgver}/${_pkgname}-${pkgver}.tar.gz")
-sha256sums=('9ce6f2923e01d5e004e95c07651c8aae68f9abe86864b8e4224b0331e49bc6ef')
+sha256sums=('e93f8a15f311b25575005b81a54324b2df2b7b005c06960f23948a73325684c7')
 
 package() {
     local _src="${_pkgname}-${pkgver}"
