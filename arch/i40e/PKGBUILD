@@ -4,7 +4,7 @@
 # local builds.
 pkgname=i40e-dkms
 _pkgname=i40e
-pkgver=2.30.83
+pkgver=2.30.87
 pkgrel=1
 pkgdesc="Intel Ethernet 700 Series (i40e) out-of-tree PF driver, DKMS"
 arch=('any')
@@ -13,7 +13,7 @@ license=('GPL-2.0-only')
 depends=('dkms')
 provides=("i40e=${pkgver}")
 source=("${_pkgname}-${pkgver}.tar.gz::https://github.com/intel/ethernet-linux-i40e/releases/download/v${pkgver}/${_pkgname}-${pkgver}.tar.gz")
-sha256sums=('ef4ee4addef344cbe7452a3a8cf9be95258f7d21a791ce0f44720ac6645b043b')
+sha256sums=('bd3fe5a11cf1fe6441ca39122b57e690c1ad9441445f16c41c046f3783ee41cc')
 
 package() {
     local _src="${_pkgname}-${pkgver}"
